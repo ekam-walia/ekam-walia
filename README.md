@@ -4,7 +4,6 @@ I’m a passionate developer who started coding back in **middle school**, drive
 
 My interests lie strongly in **cloud computing, DevOps, and distributed systems**, especially within the **Kubernetes and cloud-native ecosystem**. I enjoy exploring how large-scale systems are designed and contributing to open-source projects that power modern infrastructure.
 
-![](https://komarev.com/ghpvc/?username=ekam-walia&color=dc143c)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/snake-dark.svg">
