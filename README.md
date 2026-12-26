@@ -20,6 +20,12 @@ My interests lie strongly in **cloud computing, DevOps, and distributed systems*
   >
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/pacman-contribution-graph.svg">
+</picture>
+
 <!---
 ekam-walia/ekam-walia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
