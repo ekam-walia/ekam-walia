@@ -4,7 +4,7 @@ I’m a passionate developer who started coding back in **middle school**, drive
 
 My interests lie strongly in **cloud computing, DevOps, and distributed systems**, especially within the **Kubernetes and cloud-native ecosystem**. I enjoy exploring how large-scale systems are designed and contributing to open-source projects that power modern infrastructure.
 
-<!-- <picture>
+<picture>
   <source
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/snake-dark.svg"
@@ -17,12 +17,12 @@ My interests lie strongly in **cloud computing, DevOps, and distributed systems*
     src="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/snake-light.svg"
     alt="GitHub contribution snake"
   >
-</picture> -->
-<picture>
+</picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ekam-walia/ekam-walia/output/pacman-contribution-graph.svg">
-</picture>
+</picture> -->
 
 <!---
 ekam-walia/ekam-walia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
